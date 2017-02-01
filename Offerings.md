@@ -1,4 +1,4 @@
-The services and products that service professionals offer their clients vary widely in the way they're communicated and provided, but they vary little in the way they're scheduled and managed. Based on the feedback from many service professionals, there is a strong need to tailor the creation and booking of services to increase the usability of the app. 
+The services and products that service professionals offer their clients vary widely in the way they're communicated and provided, but they vary little in the way they're scheduled and managed. Based on the feedback from many service professionals, there is a strong need to tailor the creation and booking of services to increase the usability of the app. Additionally, allowing clients to book offerings on a recurring basis will increase convenience and engagement for both clients and service professionals. 
 
 This document explains the overall vision and status of the different types of offerings, their creation, and their scheduling. 
 
