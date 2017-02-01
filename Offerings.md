@@ -28,6 +28,8 @@ An optional photo to help illustrate the offering that will be seen by all users
 An optional lists of tasks a service professional can add to some offerings to add clarity for clients.
 ### Price
 The price of the offering.
+### Cost
+The cost of the offering (used for physical items offered).
 ### Duration
 The amount of time to deliver the offering. 
 ### Availability
@@ -39,7 +41,7 @@ Where this offering can be booked, e.g. service address(es), service area(s)
 ### Time
 When this offering can be booked, e.g. regular work hours, specific hours, a recurring regular time
 
-## User actions with offerings
+## User actions 
 ### Service professional actions
 * Create
 * Rank
@@ -61,34 +63,8 @@ When this offering can be booked, e.g. regular work hours, specific hours, a rec
 * Receive
 * Critique
 
-
-### 
-NumberOfSessions	FirstTimeClientsOnly	ClientInfoRequestedLabelToClient	ClientInfoRequested	PhotoURL	Price	Taxes	PriceRate	PriceRateUnit	PriceRateUnitMinutes	UnitCost	VisibleToClientID	BundleEligible	RecurringTypeID	SlidingScaleOffered	MaxAvailable	MinAvailable	MustBookServiceByDateID	ServiceDateID	CreatedDate	UpdatedDate	ModifiedBy	Active
-## Price
-
-## Locations
-### Service addresses
-### Service areas
-
-## Availability
-### Regular work schedule
-
 ## Templates
-
-## Recurring bookings
-
-
-## Offering Templates (JobTitlePricingTemplates Table)
-To facilitate tailored language for each job title, templates with pre-populated values, placeholders, and options for each job title and their most common services are mapped using the JobTitleServiceTemplates table. The pre-populated language can be updated by service professionals during the creation of individual services. Only relevant options for the service will be shown to improve usability. The values then get input into the ServiceProfessionalPricing table. 
-
-### Primary and Foreign Keys
-
-**JobTitlePricingTemplateID (PK)** 
-
-**JobTitleID (FK)** Foreign Key
-**ServiceTypeID (FK)** Foreign Key
-**LanguageID (FK)** Foreign Key
-**CountryID (FK)** Foreign Key
+Templates with custom labels, pre-populated values, placeholders, and options will be created by staff to make it easier for service professionals to create offerings for each job title. The templates can be updated by service professionals during the creation of offerings. Only relevant options for the offering will be shown to improve usability.
 
 ### Labels, Pre-populated Values and Placeholders
 **GroupByRank**
