@@ -1,6 +1,8 @@
-The services and products that service professionals offer their clients vary widely in the way they're communicated and provided, but they vary little in the way they're scheduled and managed. Based on the feedback from many service professionals, there is a strong need to tailor the creation and booking of services to increase the usability of the app. Additionally, allowing clients to book offerings on a recurring basis will increase convenience and engagement for both clients and service professionals. 
+The services and products that service professionals offer their clients vary widely in the way they're communicated and provided, but they vary little in the way they're scheduled and managed. Based on the feedback from many service professionals, we need to tailor the creation and booking of services to increase the usability of the app. Additionally, allowing clients to book offerings on a recurring basis increases convenience and engagement for both clients and service professionals. 
 
 This document explains the overall vision and status of the different types of offerings, their creation, and their scheduling. 
+
+Components, sub-components, attributes, users, actions
 
 ## Types of Offerings
 Name | Description | Status | Related issues
@@ -19,21 +21,30 @@ Space rental | The rental of a space to service professionals. |  |
 
 ## Components of offerings
 ### Name
-A short name for the offering that will be seen by all users.
+A short name for the offering.
 ### Description
-An optional description of the offering that will be seen by all users.
-### Photo
-An optional photo to help illustrate the offering that will be seen by all users.
-### Tasks
-An optional lists of tasks a service professional can add to some offerings to add clarity for clients.
-### Price
-The price of the offering.
-### Cost
-The cost of the offering (used for physical items offered).
-### Duration
-The amount of time to deliver the offering. 
+A description of the offering.
+#### Description sub-components
+* Task list: A list of tasks a service professional can add to some offerings to add clarity for clients.
+* Photo: A photo to help illustrate the offering that will be seen by all users.
+* Price: The price of the offering.
+* From price: For consultations, service professionals can list a from price for clients to know if they're within their budget.
+* Sliding scale: The price of the offering.
+* Cost: The cost of the offering (used for physical items offered).
+* Duration: The amount of time to deliver the offering. 
+
 ### Availability
-Assists in how we make available and schedule the offering, e.g.number of sessions included, minimum and maximum number of spots available, book by date
+Assists in how we make available and schedule the offering.
+#### Availability sub-components
+* Number of sessions
+* Minimum/maximum available
+* Minimum/maximum time
+* Time increment 
+* Book by date
+* Double-booking
+
+### Requested information from client
+Information that service professional's want to know from the client when providing the specific offering.
 ### Visibility
 Which users can see the offering, e.g. all users; first-time, existing, or specific clients.
 ### Location
@@ -53,6 +64,8 @@ When this offering can be booked, e.g. regular work hours, specific hours, a rec
 * Delete
 * Promote
 * Refund
+* Dispute
+* Invoice
 
 ### Client actions
 * View
@@ -61,21 +74,27 @@ When this offering can be booked, e.g. regular work hours, specific hours, a rec
 * Cancel
 * Payment 
 * Receive
-* Critique
+* Dispute
 
 ## Templates
-Templates with custom labels, pre-populated values, placeholders, and options will be created by staff to make it easier for service professionals to create offerings for each job title. The templates can be updated by service professionals during the creation of offerings. Only relevant options for the offering will be shown to improve usability.
+Templates are created by staff using language and options catered to each job title for service professionals to use as a base while creating offerings. Only relevant offering components are included in each template to increase usability. 
 
-### Labels, Pre-populated Values and Placeholders
-**GroupByRank**
-**GroupByLabel** will be used to group services by a common, general name for each job title so they can be displayed to the user in a readable fashion. For example, a cleaning professional would have one service group named "Services" that would include "First-time cleaning", "Routine cleaning" and another named "Add-on services" that would include "Refrigerator cleaning", "Oven cleaning"
-**GroupByHelperLanguage** will be used to explain to the service professional how to use the templates in the service group (it will need to be identical for each template in the group). **Let's discuss how this looks in the API so there aren't duplicate values**
-**NameDefaultValue** will be used as the default value for the name of the service. Service Professionals can update this but don't necessarily have to if they agree with the initial value. Creating values for each job title will increase the usability. When there is no NameDefaultValue present, NameDefaultPlaceholder will be used.
-**NameDefaultPlaceholder** will be used when a NameDefaultValue does not exist as the template is more generic and a placeholder, e.g. "Add-on service", makes more sense. The service professional will be required to enter a value.
-**DescriptionValue** 
-**DescriptionPlaceholder** will be used to communicate to the service professional an example of what they could write in the description. 
-**PricingRateUnitDefaultValue** will be used for "rate" and "consultation" services to display the most common rate for the job title with the ability for the service professional to overwrite. 
-**PricingRateUnitMinutes**
+### Labels, rankings, hard-coded and pre-populated values, and placeholders
+To ensure service professionals understand what information we're asking them for, templates have custom labels, hard-coded values, and/or placeholders. 
+
+Labels and rankings are used to group services by a common, general name for each job title so they can be displayed to the user in a readable fashion. For example, a cleaning professional would have one service group named "Services" that would include "First-time cleaning", "Routine cleaning" and another named "Add-on services" that would include "Refrigerator cleaning", "Oven cleaning"
+
+Hard-coded values are used to make a more consistent experience for the client, e.g. naming all dog walker consultations "Meet and greet". Pre-populated values can be edited by the service professional.
+
+### Helper language
+Helper language is included to explain to the service professional how each group of templates should be used.
+
+### Component inclusion
+
+### Component display options
+
+### Booking options
+
 **ClientInfoRequestedLabel**
 **ClientInfoRequestedValue**
 **ClientInfoRequestedPlaceholder**
@@ -90,10 +109,10 @@ Templates with custom labels, pre-populated values, placeholders, and options wi
 
 ### Client Visibility
 **DefaultVisibleToClient** 
-**ShowToAnyoneOption** will be a flag of whether to include "Anyone" in the client visiblity dropdown.
-**ShowToFirstTimeClientsOnlyOption** will be a flag of whether to include "First-time clients only" in the client visiblity dropdown.
-**ShowToExisitingClientsOnlyOption** will be a flag of whether to include "Existing clients only" in the client visiblity dropdown.
-**ShowToSpecificClientOnlyOption** will be a flag of whether to include "Specific clients only" in the client visiblity dropdown.
+**ShowToAnyoneOption** will be a flag of whether to include "Anyone" in the client visibility dropdown.
+**ShowToFirstTimeClientsOnlyOption** will be a flag of whether to include "First-time clients only" in the client visibility dropdown.
+**ShowToExisitingClientsOnlyOption** will be a flag of whether to include "Existing clients only" in the client visibility dropdown.
+**ShowToSpecificClientOnlyOption** will be a flag of whether to include "Specific clients only" in the client visibility dropdown.
 
 ### Booking Behavior
 **BundleEligible** will be a flag of whether the service being created should be eligible to be part of a bundle, e.g. a first-time client consultation wouldn't be part of a bundle. 
