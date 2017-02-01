@@ -1,21 +1,50 @@
 The services and products that service professionals offer their clients vary widely in the way they're communicated and provided, but they vary little in the way they're scheduled and managed. Based on the feedback from many service professionals, there is a strong need to tailor the creation and booking of services to increase the usability of the app. 
 
-## Offering types
-OfferingTypeID | Offering Type | Description | Status
+This document explains the overall vision and status of the different types of offerings, their creation, and their scheduling. 
+
+## Offering Types (OfferingTypes table formerly PricingType)
+OfferingTypeID | Name | Description | Status
 ------------ | ------------ | ------------ | ------------
 1 | Rate service | Services that are booked by the hour, visit, night, word, etc. | 
-2 | Bundle | A bundle of multiple services or items with a single price. | 
-3 | Multi-session service | Services that are purchased in bulk and scheduled one at a time. | 
+2 | Bundle | A bundle of multiple services or items with a single price. | See [Issue 34](https://github.com/loconomics/loconomics/issues/34)
+3 | Multi-session service | Services that are purchased in bulk and scheduled one at a time. | See [Issue 44](https://github.com/loconomics/loconomics/issues/44)
 5 | In-person consultation | A consultation done in-person with the client to discuss services before they're provided. | 
 6 | Service | A basic service. | 
 7 | Add-on service | A service that a client can add on to at least one other service. Cannot be booked on its own. | 
-8 | Rolling multi-client service | A service provided at a regularly scheduled time and available to multiple clients, e.g. a class or group. | 
-9 | Multi-session multi-client service | A service provided for a set number of sessions at specific times and available to multiple clients, e.g. a workshop or boot camp. | 
+8 | Rolling multi-client service | A service provided at a regularly scheduled time and available to multiple clients, e.g. a class or group. | [Issue 47](https://github.com/loconomics/loconomics/issues/47)
+9 | Multi-session multi-client service | A service provided for a set number of sessions at specific times and available to multiple clients, e.g. a workshop or boot camp. | See [Issue 36](https://github.com/loconomics/loconomics/issues/36)
 10 | Phone consultation | A consultation done over the phone with the client to discuss services before they're provided. | 
 11 | Item | A physical product or item sold to a client, e.g. parts, health and beauty products. | 
 12 | Space rental | The rental of a space to service professionals. | 
-## Offering information
 
+## Offerings (Offerings table formerly providerpackage)
+Where we store all of the offerings for service professionals
+### Primary and Foreign Keys
+* OfferingID (PK)
+* LanguageID (PK)
+* CountryID (PK)
+* ServiceProfessionalUserID (FK)
+* JobTitleID (FK)
+* OfferingTypeID (FK)
+* OfferingTemplateID (FK): This enables us to show necessary labels, placeholders, and options in edit mode.			
+* ParentBookingID (FK): This is used for multi-session offerings.
+
+### Display
+* OfferingRank
+* GroupByRank
+* GroupByLabel
+
+### Description
+* Name	
+* Description	
+* Duration	
+
+### Double-booking information
+* GapDuration	
+* FinishDuration	
+
+### 
+NumberOfSessions	FirstTimeClientsOnly	ClientInfoRequestedLabelToClient	ClientInfoRequested	PhotoURL	Price	Taxes	PriceRate	PriceRateUnit	PriceRateUnitMinutes	UnitCost	VisibleToClientID	BundleEligible	RecurringTypeID	SlidingScaleOffered	MaxAvailable	MinAvailable	MustBookServiceByDateID	ServiceDateID	CreatedDate	UpdatedDate	ModifiedBy	Active
 ## Price
 
 ## Locations
