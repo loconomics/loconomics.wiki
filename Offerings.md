@@ -2,9 +2,8 @@ The services and products that service professionals offer their clients vary wi
 
 This document explains the overall vision and status of the different types of offerings, their creation, and their scheduling. 
 
-Components, sub-components, attributes, users, actions
 
-## Types of Offerings
+## Types 
 Name | Description | Status | Related issues
 ------------ | ------------ | ------------ | ------------
 Service | A basic service. |  | 
@@ -19,7 +18,7 @@ Multi-session multi-client service | A service provided for a set number of sess
 Item | A physical product or item sold to a client, e.g. parts, health and beauty products. |  | 
 Space rental | The rental of a space to service professionals. |  | 
 
-## Components of offerings
+## Components
 ### Name
 A short name for the offering.
 ### Description
@@ -52,7 +51,7 @@ Where this offering can be booked, e.g. service address(es), service area(s)
 ### Time
 When this offering can be booked, e.g. regular work hours, specific hours, a recurring regular time
 
-## User actions 
+## Actions
 ### Service professional actions
 * Create
 * Rank
