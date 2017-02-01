@@ -2,46 +2,65 @@ The services and products that service professionals offer their clients vary wi
 
 This document explains the overall vision and status of the different types of offerings, their creation, and their scheduling. 
 
-## Offering Types (OfferingTypes table formerly PricingType)
-OfferingTypeID | Name | Description | Status
+## Types of Offerings
+Name | Description | Status | Related issues
 ------------ | ------------ | ------------ | ------------
-1 | Rate service | Services that are booked by the hour, visit, night, word, etc. | 
-2 | Bundle | A bundle of multiple services or items with a single price. | See [Issue 34](https://github.com/loconomics/loconomics/issues/34)
-3 | Multi-session service | Services that are purchased in bulk and scheduled one at a time. | See [Issue 44](https://github.com/loconomics/loconomics/issues/44)
-5 | In-person consultation | A consultation done in-person with the client to discuss services before they're provided. | 
-6 | Service | A basic service. | 
-7 | Add-on service | A service that a client can add on to at least one other service. Cannot be booked on its own. | 
-8 | Rolling multi-client service | A service provided at a regularly scheduled time and available to multiple clients, e.g. a class or group. | [Issue 47](https://github.com/loconomics/loconomics/issues/47)
-9 | Multi-session multi-client service | A service provided for a set number of sessions at specific times and available to multiple clients, e.g. a workshop or boot camp. | See [Issue 36](https://github.com/loconomics/loconomics/issues/36)
-10 | Phone consultation | A consultation done over the phone with the client to discuss services before they're provided. | 
-11 | Item | A physical product or item sold to a client, e.g. parts, health and beauty products. | 
-12 | Space rental | The rental of a space to service professionals. | 
+Service | A basic service. |  | 
+Rate service | Services that are booked by the hour, visit, night, word, etc. |  | 
+In-person consultation | A consultation done in-person with the client to discuss services before they're provided. |  | 
+Phone consultation | A consultation done over the phone with the client to discuss services before they're provided. |  | 
+Multi-session service | Services that are purchased in bulk and scheduled one at a time. |  | [#44](https://github.com/loconomics/loconomics/issues/44)
+Bundle | A bundle of multiple services or items with a single price. |  | [#34](https://github.com/loconomics/loconomics/issues/34)
+Add-on service | A service that a client can add on to at least one other service. Cannot be booked on its own. |  | 
+Rolling multi-client service | A service provided at a regularly scheduled time and available to multiple clients, e.g. a class or group. |  | [#47](https://github.com/loconomics/loconomics/issues/47)
+Multi-session multi-client service | A service provided for a set number of sessions at specific times and available to multiple clients, e.g. a workshop or boot camp. |  | [#36](https://github.com/loconomics/loconomics/issues/36)
+Item | A physical product or item sold to a client, e.g. parts, health and beauty products. |  | 
+Space rental | The rental of a space to service professionals. |  | 
 
-## Offerings (Offerings table formerly providerpackage)
-Where we store all of the offerings for service professionals
-### Primary and Foreign Keys
-* OfferingID (PK)
-* LanguageID (PK)
-* CountryID (PK)
-* ServiceProfessionalUserID (FK)
-* JobTitleID (FK)
-* OfferingTypeID (FK)
-* OfferingTemplateID (FK): This enables us to show necessary labels, placeholders, and options in edit mode.			
-* ParentBookingID (FK): This is used for multi-session offerings.
-
-### Display
-* OfferingRank
-* GroupByRank
-* GroupByLabel
-
+## Components of offerings
+### Name
+A short name for the offering that will be seen by all users.
 ### Description
-* Name	
-* Description	
-* Duration	
+An optional description of the offering that will be seen by all users.
+### Photo
+An optional photo to help illustrate the offering that will be seen by all users.
+### Tasks
+An optional lists of tasks a service professional can add to some offerings to add clarity for clients.
+### Price
+The price of the offering.
+### Duration
+The amount of time to deliver the offering. 
+### Availability
+Assists in how we make available and schedule the offering, e.g.number of sessions included, minimum and maximum number of spots available, book by date
+### Visibility
+Which users can see the offering, e.g. all users; first-time, existing, or specific clients.
+### Location
+Where this offering can be booked, e.g. service address(es), service area(s)
+### Time
+When this offering can be booked, e.g. regular work hours, specific hours, a recurring regular time
 
-### Double-booking information
-* GapDuration	
-* FinishDuration	
+## User actions with offerings
+### Service professional actions
+* Create
+* Rank
+* Edit
+* Schedule 
+* Reschedule 
+* Cancel
+* Fulfill
+* Delete
+* Promote
+* Refund
+
+### Client actions
+* View
+* Schedule
+* Reschedule
+* Cancel
+* Payment 
+* Receive
+* Critique
+
 
 ### 
 NumberOfSessions	FirstTimeClientsOnly	ClientInfoRequestedLabelToClient	ClientInfoRequested	PhotoURL	Price	Taxes	PriceRate	PriceRateUnit	PriceRateUnitMinutes	UnitCost	VisibleToClientID	BundleEligible	RecurringTypeID	SlidingScaleOffered	MaxAvailable	MinAvailable	MustBookServiceByDateID	ServiceDateID	CreatedDate	UpdatedDate	ModifiedBy	Active
