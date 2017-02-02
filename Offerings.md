@@ -26,30 +26,43 @@ A description of the offering.
 #### Description sub-components
 * Task list: A list of tasks a service professional can add to some offerings to add clarity for clients.
 * Photo: A photo to help illustrate the offering that will be seen by all users.
-* Price: The price of the offering.
-* From price: For consultations, service professionals can list a from price for clients to know if they're within their budget.
-* Sliding scale: The price of the offering.
+
+### Pricing
+Clearly defined pricing.
+#### Pricing sub-components
+* Price: A flat price of the offering.
+* Rate price: A rate price, e.g. hourly, daily, nightly, etc.
+* From price: For consultations, service professionals can list a from price for clients to know if they're within their budget. It includes an option for offering a sliding scale.
 * Cost: The cost of the offering (used for physical items offered).
+* Bundle eligible: Whether or not the offering can be bundled with other offering, e.g. a cut and color.
+
+### Time
+The time specifics of the offering.
+#### Time sub-components
 * Duration: The amount of time to deliver the offering. 
+* Number of sessions 
+* Time increment: Used when booking a rate, e.g. 15-min, 30-min, Hour 
+* Minimum/maximum time: Used for rate offerings.
+* Double-booking: Gap and finish durations for offerings i.e. hair colorings.
 
 ### Availability
 Assists in how we make available and schedule the offering.
 #### Availability sub-components
-* Number of sessions
-* Minimum/maximum available
-* Minimum/maximum time
-* Time increment 
-* Book by date
-* Double-booking
+* Minimum/maximum available: Allows the service professional to accept more than one client at a time, e.g. yoga class, dog walking pack, and keeps their calendar free until the maximum is reached. They may also want a minimum number and cancel the offering should that not be reached.
+* Book by date: For classes or workshops, the service professional may want to set a registration deadline.
+* Schedule: When this offering can be booked, e.g. regular work hours, specific hours, specific date/time, a recurring regular time
+* Recurring frequency: Determines the recurring frequency template used in the booking path depending on the offering, e.g. Occasional options for haircuts, frequent for house cleaning, very frequent for pet sitting. Preset by staff using templates.
 
-### Requested information from client
+### Client info
 Information that service professional's want to know from the client when providing the specific offering.
+#### Client info sub-components
+* Requested information: A text box containing questions a service professional would like to know when the client books the offering.
+* Client intake form: A pdf file we send clients to fill out prior to their appointment. 
+
 ### Visibility
 Which users can see the offering, e.g. all users; first-time, existing, or specific clients.
 ### Location
-Where this offering can be booked, e.g. service address(es), service area(s)
-### Time
-When this offering can be booked, e.g. regular work hours, specific hours, a recurring regular time
+Where this offering can be booked, e.g. service address(es), service area(s), phone
 
 ## Actions
 ### Service professional actions
@@ -71,189 +84,11 @@ When this offering can be booked, e.g. regular work hours, specific hours, a rec
 * Schedule
 * Reschedule
 * Cancel
-* Payment 
+* Pay
 * Receive
 * Dispute
 
-## Templates
-Templates are created by staff using language and options catered to each job title for service professionals to use as a base while creating offerings. Only relevant offering components are included in each template to increase usability. 
+## Templates 
+_Related issues: [#139](https://github.com/loconomics/loconomics/issues/139)_
 
-### Labels, rankings, hard-coded and pre-populated values, and placeholders
-To ensure service professionals understand what information we're asking them for, templates have custom labels, hard-coded values, and/or placeholders. 
-
-Labels and rankings are used to group services by a common, general name for each job title so they can be displayed to the user in a readable fashion. For example, a cleaning professional would have one service group named "Services" that would include "First-time cleaning", "Routine cleaning" and another named "Add-on services" that would include "Refrigerator cleaning", "Oven cleaning"
-
-Hard-coded values are used to make a more consistent experience for the client, e.g. naming all dog walker consultations "Meet and greet". Pre-populated values can be edited by the service professional.
-
-### Helper language
-Helper language is included to explain to the service professional how each group of templates should be used.
-
-### Component inclusion
-
-### Component display options
-
-### Booking options
-
-**ClientInfoRequestedLabel**
-**ClientInfoRequestedValue**
-**ClientInfoRequestedPlaceholder**
-**RateLabelToClient**
-**RateLabelToServiceProfessional**
-**ServiceProfessionalMinimumTime**
-**ServiceProfessionalMaximumTime**
-**ServiceProfessionalTimeIncrements**
-
-### Tasks Lists
-**IncludeTaskListOption** will be a flag to include task lists for the template, e.g. a task list for a cleaning professional's "Routine cleaning".
-
-### Client Visibility
-**DefaultVisibleToClient** 
-**ShowToAnyoneOption** will be a flag of whether to include "Anyone" in the client visibility dropdown.
-**ShowToFirstTimeClientsOnlyOption** will be a flag of whether to include "First-time clients only" in the client visibility dropdown.
-**ShowToExisitingClientsOnlyOption** will be a flag of whether to include "Existing clients only" in the client visibility dropdown.
-**ShowToSpecificClientOnlyOption** will be a flag of whether to include "Specific clients only" in the client visibility dropdown.
-
-### Booking Behavior
-**BundleEligible** will be a flag of whether the service being created should be eligible to be part of a bundle, e.g. a first-time client consultation wouldn't be part of a bundle. 
-**AllowToRebook** will be a flag of whether the service being created should be eligible to be booked more than once, e.g. a first-time cleaning can only be booked once. 
-**ShowDoubleBookingOptions**
-**RecurringFrequencyShownID**
-- The following options will be used:
-    - ID=0=Not able to be booked on a recurring basis
-    - ID=1=Very frequent
-    - ID=2=Frequent
-    - ID=3=Occasionally
-    - ID=4=Match service being booked
-**MustBeBookedInSeries**
-**MaxSpotsAvailable** or **MaxConcurrent**
-
-### Location Behavior
-**ShowServiceAreaOption** will be a flag of whether to include the service professional's service area(s) in the location dropdown, e.g. a dog boarder would not need to show an area whereas a cleaning professional would.
-**ShowServiceLocationOption** will be a flag of whether to include service professional's service locations(s) in the location dropdown, e.g. a cleaning professional would not need to show a location whereas a dog boarder would.
-**ShowWorkRemotelyOption** will be a flag of whether to include service professional's remote working option(s) in the location dropdown, e.g. a dog boarder would not need to show remote working options whereas a software developer would.
-
-### Other Options
-**ShowSlidingScaleOption** will be a flag of whether to include a checkbox for the service professional to mark the service as one in which they offer sliding scales, e.g. psychotherapists generally offer sliding scales whereas cleaning professionals do not.
-**ShowTradeOption** will be a flag of whether to include a checkbox for the service professional to mark the service as eligible to trade with other service professionals, e.g. massage therapists would be open to trading with each other or other service professionals. The "trade" will not currently be done through Loconomics, but it let's service professionals know they contact each other to faciliate.
-**ShowUnitCost** will be a flag of whether or not to display a field to enter the cost of an item/product/part so that we can eventually facilitate accounting records for sales of these items.
-
-### General Information
-**CreatedDate**
-**CreatedDate**
-**ModifiedBy**
-**Active**
-
-## Service Professional Service (ServiceProfessionalService table, formerly providerpackage)
-To store services for each service professional and have the ability to:
-- display a service to some or all of users
-- schedule some services on a recurring basis
-- have client-specific pricing 
-
-### Primary and Foreign Keys 
-**ServiceProfessionalServiceID** Primary Key 
-**JobTitlePricingTemplateID** Foreign Key
-**ServiceTypeID** Foreign Key
-**ServiceProfessionalUserID** Foreign Key
-**JobTitleID** Foreign Key
-**ParentBookingID** Foreign Key 
-- default set to null
-**LanguageID** Foreign Key 
-**CountryID** Foreign Key 
-
-### Service Information
-**Name** The name the Service Professional gives to the service that will be displayed to the client.
-**Description** The description the Service Professional gives to the service that will be displayed to the client.
-**Duration** The duration of time the service is to be performed. It is null for Rate services and some add-ons.
-**GapDuration** The gap duration of time the service is to be performed where the service professional has a client that requires processing time, e.g. a hair color service. It is null for any services that do not allow double-bookings.
-**FinishDuration** The finish duration of time the service is to be performed for services that require a processing time, e.g. a hair color service. It is null for any services that do not allow double-bookings.
-**NumberOfSessions** The number of sessions included with the service. Default is set to 1.
-**ClientInfoRequestedLabelToClient** 
-**ClientInfoRequestedLabelToServiceProfessional**
-**ClientInfoRequested**
-**ClientInfo**
-**PhotoURL**
-
-### Pricing Information
-**Price** The price of the service. It can be null for Rate services and $0.00 for others, e.g. consultations.
-**PriceRate** The price for Rate services.
-**PriceRateUnit** The unit for Rate services. 
-**PricingRateUnitMinutes**
-**UnitCost** The cost of an item/product/part so that we can eventually facilitate accounting records for sales of these items.
-
-### Visibility Information
-**VisibleToClientID**
-- The following options will be used:
-    - ID=-4=Only other service professionals
-    - ID=-3=Only me (for services clients don’t fully understand)
-    - ID=-2=First-time clients only
-    - ID=-1=Existing clients only
-    - ID=0=All marketplace users (default)
-    - ID=@ClientID=specific client
-
-### Booking Behavior
-**BundleEligible** determines whether the service being created should be eligible to be part of a bundle, e.g. a first-time client consultation wouldn't be part of a bundle. 
-**AllowToRebook** determines whether the service being created should be eligible to be booked more than once, e.g. a first-time cleaning can only be booked once. 
-**RecurringFrequencyShownID**
-- The following options will be used:
-    - ID=0=Not able to be booked on a recurring basis
-    - ID=1=Very frequent
-    - ID=2=Frequent
-    - ID=3=Occasionally
-
-
-### Other Options
-**SlidingScaleOffered** will be a flag of whether to include a checkbox for the service professional to mark the service as one in which they offer sliding scales, e.g. psychotherapists generally offer sliding scales whereas cleaning professionals do not.
-**AvailableToTrade** will be a flag of whether to include a checkbox for the service professional to mark the service as eligible to trade with other service professionals, e.g. massage therapists would be open to trading with each other or other service professionals. The "trade" will not currently be done through Loconomics, but it let's service professionals know they contact each other to faciliate.
-
-
-### Availability Restrictions 
-**MustBookServiceByDateID** for classes or workshop series
-**ServiceDateID** (must be able to link to a recurring appointment if necessary....two different types: for RollingMultiClientService the packagepricing will just be duplicated as each is an individual class with an expiration (Active=0 after the start date. For PackageMultiClientService, there will be just one packagepricingID)
-**MaxAvailable** (default 1) - participants/dogs
-**MinAvailable**
-**
-
-### General Information
-**CreatedDate**
-**UpdatedDate**
-**ModifiedBy**
-**Active**
-
-
-[ ] BasedOnPackagePricingID ??
-[ ] TimeRestrictions (text box)
-[ ] RestrictionRuleID
-
-
-[ ] DogPackID (dog pack? daycare?) 
-
-
-## Service Professional Service Location (ServiceProfessionalServiceAddresses table formerly serviceaddress)
-To store services for each service professional and have the ability to:
-- display a service to some or all of users
-- schedule some services on a recurring basis
-- have client-specific pricing 
-
-### Primary and Foreign Keys
-**ServiceProfessionalServiceID**
-**AddressID**
-
-### Address info
-**ServicesPerformedAtLocation**
-**TravelFromLocation**
-**ServiceRadiusFromLocation**
-**TransportType**
-**PreferredAddress**
-
-### General Info
-**CreatedDate**
-**UpdatedDate**
-**ModifiedBy**
-**Active**
-
-
-## Client Intake Form
-**ClientIntakeFormID**
-**JobTitleID**
-**
-
+Templates are created by staff using language catered to each job title to assist service professionals creating offerings. Only relevant offering components/sub-components are included in each template to increase usability.
