@@ -24,6 +24,7 @@ A short name for the offering.
 ### Description
 A description of the offering.
 #### Description sub-components
+* Text description
 * Task list: A list of tasks a service professional can add to some offerings to add clarity for clients.
 * Photo: A photo to help illustrate the offering that will be seen by all users.
 
