@@ -1,22 +1,39 @@
 The services and products that service professionals offer their clients vary widely in the way they're communicated and provided, but they vary little in the way they're scheduled and managed. Based on the feedback from many service professionals, we need to tailor the creation and booking of services to increase the usability of the app. Additionally, allowing clients to book offerings on a recurring basis increases convenience and engagement for both clients and service professionals. 
 
-This document explains the overall vision and status of the different types of offerings, their creation, and their scheduling. 
+This document explains the overall vision and status of the different types of offerings, their components, and their creation. 
 
 
 ## Types 
-Name | Description | Status | Related issues
------------- | ------------ | ------------ | ------------
-Service | A basic service. |  | 
-Rate service | Services that are booked by the hour, visit, night, word, etc. |  | 
-In-person consultation | A consultation done in-person with the client to discuss services before they're provided. |  | 
-Phone consultation | A consultation done over the phone with the client to discuss services before they're provided. |  | 
-Multi-session service | Services that are purchased in bulk and scheduled one at a time. |  | [#44](https://github.com/loconomics/loconomics/issues/44)
-Bundle | A bundle of multiple services or items with a single price. |  | [#34](https://github.com/loconomics/loconomics/issues/34)
-Add-on service | A service that a client can add on to at least one other service. Cannot be booked on its own. |  | 
-Rolling multi-client service | A service provided at a regularly scheduled time and available to multiple clients, e.g. a class or group. |  | [#47](https://github.com/loconomics/loconomics/issues/47)
-Multi-session multi-client service | A service provided for a set number of sessions at specific times and available to multiple clients, e.g. a workshop or boot camp. |  | [#36](https://github.com/loconomics/loconomics/issues/36)
-Item | A physical product or item sold to a client, e.g. parts, health and beauty products. |  | 
-Space rental | The rental of a space to service professionals. |  | 
+### Service 
+A basic service.
+### Rate service 
+Services that are booked by the hour, visit, night, word, etc. 
+### In-person consultation
+A consultation done in-person with the client to discuss services before they're provided.
+### Phone consultation
+A consultation done over the phone with the client to discuss services before they're provided.
+### Multi-session service
+_Related issues: [#44](https://github.com/loconomics/loconomics/issues/44)_
+
+Services that are purchased in bulk and scheduled one at a time.
+### Bundle
+_Related issues: [#34](https://github.com/loconomics/loconomics/issues/34)_
+
+A bundle of multiple services or items with a single price.
+### Add-on service
+A service that a client can add on to at least one other service. Cannot be booked on its own.
+### Rolling multi-client service
+_Related issues: [#47](https://github.com/loconomics/loconomics/issues/47)_
+
+A service provided at a regularly scheduled time and available to multiple clients, e.g. a class or group.
+### Multi-session multi-client service
+_Related issues: [#36](https://github.com/loconomics/loconomics/issues/36)_
+
+A service provided for a set number of sessions at specific times and available to multiple clients, e.g. a workshop or boot camp.
+### Item
+A physical product or item sold to a client, e.g. parts, health and beauty products. 
+### Space rental 
+The rental of a space to service professionals.
 
 ## Components
 ### Name
