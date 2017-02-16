@@ -4,23 +4,34 @@ Here we'll provide a high-level overview of feature sets to document how they wo
 
 ## Feature sets
 
-Dashboard
+[Dashboard](https://github.com/loconomics/loconomics/wiki/Dashboard)
 
-Scheduler
+[Calendar](https://github.com/loconomics/loconomics/wiki/Calendar)
 
-Offerings
+[Inbox](https://github.com/loconomics/loconomics/wiki/Inbox)
 
-Marketplace Profile
+[Client Manager](https://github.com/loconomics/loconomics/wiki/Client-Manager)
 
-Payments
+[Listings](https://github.com/loconomics/loconomics/wiki/Listings)
 
-Performance
+[Offerings](https://github.com/loconomics/loconomics/wiki/Offerings)
 
-Reviews
+[Profile](https://github.com/loconomics/loconomics/wiki/Profile)
 
-Account
+[Account](https://github.com/loconomics/loconomics/wiki/Account)
 
-Your Cooperative
+[Cooperative](https://github.com/loconomics/loconomics/wiki/Cooperative)
+
+[Onboarding](https://github.com/loconomics/loconomics/wiki/Onboarding)
+
+[Search](https://github.com/loconomics/loconomics/wiki/Search)
+
+[Booking](https://github.com/loconomics/loconomics/wiki/Booking)
+
+[Admin Tools](https://github.com/loconomics/loconomics/wiki/Admin-Tools)
+
+[Voice of the Customer Program](https://github.com/loconomics/loconomics/wiki/Voice-of-the-Customer-Program)
+
 
 Objects 
 
